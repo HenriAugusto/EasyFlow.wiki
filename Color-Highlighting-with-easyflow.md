@@ -1,13 +1,14 @@
-
 This article is about a resource i've been using in my Pure Data programming throughout the years. It is simply my suggestion, based on my practical experience, of you you **can** do to better organize your code in case you need it. There are **no rules** and **no right or wrong** here.
 
 I've devised those practices naturally to solve some organization challenges when writing complex code. From time to time i question, change or expand those contexts. I've decided to share them in hope they might me useful for other people. I'm, of course, open to suggestions and hear about your experience.
 
 PD is graphical language. So managing space is crucial to organizing your code (especially if you're using small displays).
 
-***
+You should see examples of color highlighting throughout the library.
 
-*(if you don't know what an abstraction does just check easyflow-help.pd. There is no other abstraction/external besides those of this library on this examples)*
+*(if you don't know what an abstraction does just check easyflow-help.pd. Every examples use only vanilla and easyflow unless otherwise noted)*
+
+***
 
 First i'm going to show you why using color highlighting might be useful and show some examples. Then finally i'm going to show how to do it using easyflow.
 
@@ -47,5 +48,29 @@ Say, if you're looking for a specific send/receive name related to some function
 
 ***
 
-Only by using those rectangles and circles you can do wonders to organize your code. There is one more kind of wireless connection that i like to mark. Let's call it "variable wireless connection".
+I also like to mark [inlet]s and [outlet]s. This gives mainly two advantages:
 
+* You can easily find and distinguish them.
+* It becomes evident when you accidentally change their order!
+
+The second advantage is important because when you create an abstraction the inlets and outlets are shown in the parent patch according to their position!
+
+![easyflowMapImg.png](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/easyflowMapImg.png)
+
+I mark them with an rectangle containing it's number with a black background and white label.
+
+***
+
+Only by using those rectangles and circles you can do wonders to organize your code. There is one more kind of wireless connection that i like to mark. Let's call it "variable wireless connection". Below is an simple example of how to do it
+
+![variableWirelessConnection.png](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/variableWirelessConnection.png)
+
+For this one i will use an example from the [Guilla](https://github.com/HenriAugusto/Guilla) library. It is a in-patch color picker.
+
+![color picker demo.gif](https://github.com/HenriAugusto/Guilla/blob/master/images/colorPickerDemo.gif)
+
+I'm not going on the details because it is not needed but it works basically by defining using data structures to define and draw squares with varying colors. When you click one of them it send it's color to the outlet.
+
+Here we face an issue. 
+
+A lot of those objects are very complex. Everytime you load a patch it has to parse the .pd file and load and connect everything. The abstractions responsible to calculating the colors are themselves somewhat big. Now put a lot of this stuff together and it can take you about 5 seconds to simply load an abstraction. How can we minimize that?
