@@ -6,25 +6,28 @@ Now let's take a look at the objects created for the purpose of aiding you in ma
 
 ![[easyflow/colorcnv]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorCnvDemo.png)
 
-this object creates internally an rectangle [cnv] with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorCnv] any more. You can just copy paste from your code.
+this object creates internally an rectangle [cnv] with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorCnv] any more. You can just copy paste from your code. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
 
 ### [labelCnv]
 
 ![[easyflow/labelCnv]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/labelCnvDemo.png)
 
-this object creates internally an [cnv] with the label provided as an argument. The background and label color can also be passed as arguments. After creating the abstraction you can copy-paste the [cnv] into your code. After it was copy pasted you might want to use [labelCnv] because it resizes automatically to fit the size of your label.
+this object creates internally an [cnv] with the label provided as an argument. The background and label color can also be passed as arguments. After creating the abstraction you can copy-paste the [cnv] into your code. After it was copy pasted you might want to use [labelCnv] because it resizes automatically to fit the size of your label. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
+
 
 ### [colorCirc]
 
 ![[easyflow/colorCirc]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorCircDemo.png)
 
-this object creates internally an [cnv] with a white background and a Circular label with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorTnv] any more. You can just copy paste from your code.
+this object creates internally an [cnv] with a white background and a Circular label with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorTnv] any more. You can just copy paste from your code. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
+
 
 ### [colorTri]
 
 ![[easyflow/colortri]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorTriDemo.png)
 
-this object creates internally an [cnv] with a white background and a triangular label with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorTnv] any more. You can just copy paste from your code.
+this object creates internally an [cnv] with a white background and a triangular label with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorTnv] any more. You can just copy paste from your code. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
+
 
 ### [colorSyntax]
 
