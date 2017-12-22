@@ -1,7 +1,5 @@
 
-***
-
-I also like to mark [inlet]s and [outlet]s. This gives mainly two advantages:
+One can also mark [inlet]s and [outlet]s. This gives mainly two advantages:
 
 * You can easily find and distinguish them.
 * It becomes evident when you accidentally change their order!
