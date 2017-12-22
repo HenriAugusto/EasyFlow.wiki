@@ -1,10 +1,10 @@
-This article is about a resource i've been using in my Pure Data programming throughout the years. It is simply my suggestion, based on my practical experience, of you you **can** do to better organize your code in case you need it. There are **no rules** and **no right or wrong** here.
+This article is about a technique i've been using in my Pure Data programming throughout the years. It is simply my suggestion, based on my practical experience, of you you **can** do to better organize your code in case you need it. There are **no rules** and **no right or wrong** here.
 
-I've devised those practices naturally to solve some organization challenges when writing complex code. From time to time i question, change or expand those contexts. I've decided to share them in hope they might me useful for other people. I'm, of course, open to suggestions and hear about your experience.
+I've devised those practices naturally to solve some organization challenges when writing complex code. From time to time i question, change or expand those concepts. I've decided to share them in hope they might me useful for other people. I I am, of course, open to suggestions and would like to hear about your experience.
 
 PD is graphical language. So managing space is crucial to organizing your code (especially if you're using small displays).
 
-You should see examples of color highlighting throughout the library.
+You should see many examples of color highlighting throughout the easyflow library.
 
 *(if you don't know what an abstraction does just check easyflow-help.pd. Every examples use only vanilla and easyflow unless otherwise noted)*
 
