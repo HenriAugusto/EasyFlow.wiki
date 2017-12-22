@@ -1,6 +1,8 @@
 This article is about a technique i've been using in my Pure Data programming throughout the years. It is simply my suggestion, based on my practical experience, of you you **can** do to better organize your code in case you need it. There are **no rules** and **no right or wrong** here.
 
-I've devised those practices naturally to solve some organization challenges when writing complex code. From time to time i question, change or expand those concepts. I've decided to share them in hope they might me useful for other people. I am, of course, open to suggestions and would like to hear about your experience. it's important to note that those techniques should **not** alter in anyway the functionality of the code.
+I've devised those practices naturally to solve some organization challenges when writing complex code. From time to time i question, change or expand those concepts. I've decided to share them in hope they might me useful for other people. I am, of course, open to suggestions and would like to hear about your experience. 
+
+It is important to note that those techniques should **not** alter in anyway the functionality of the code.
 
 PD is graphical language. So managing space is crucial to organizing your code (especially if you're using small displays).
 
