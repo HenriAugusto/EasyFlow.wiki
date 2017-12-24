@@ -7,3 +7,5 @@
 [4 - Color Highlighting with easyflow ‐ variable wireless connections](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
 
 [5 - Color Highlighting with easyflow ‐ the abstractions](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-the-abstractions)
+
+[6 - Color Highlighting with easyflow ‐ considerations](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-considerations)
