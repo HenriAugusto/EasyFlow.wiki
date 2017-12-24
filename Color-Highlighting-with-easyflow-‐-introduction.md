@@ -2,15 +2,20 @@ This article is about a technique i've been using in my Pure Data programming th
 
 I've devised those practices naturally to solve some organization challenges when writing complex code. From time to time i question, change or expand those concepts. I've decided to share them in hope they might me useful for other people. I am, of course, open to suggestions and would like to hear about your experience. 
 
-It is important to note that those techniques should **not** alter in anyway the functionality of the code.
+***
 
-PD is graphical language. So managing space is crucial to organizing your code (especially if you're using small displays).
+The result was some kind of color highlighting, somewhat similar to syntax highlighting but you're not coloring words according to their use but instead coloring wireless connections in order to take advantage of the [send][receive] objects to write clean and easily readable code.
+
+**It is important to note that those techniques should **not** alter in anyway the functionality of the code.** Just like syntax highlighting in any text editor.
+
+PD is a graphical language. So managing space is crucial to organizing your code (especially if you're using small displays).
 
 You should see many examples of color highlighting throughout the easyflow library.
 
 *(if you don't know what an abstraction does just check easyflow-help.pd. Every examples use only vanilla and easyflow unless otherwise noted)*
 
 ***
+## Motivation
 
 First i'm going to show you why using color highlighting might be useful and show some examples. Then finally i'm going to show how to do it using easyflow.
 
@@ -47,3 +52,8 @@ After looking at [pd mode1] is still you can quiclky find it is inside [pd check
 Easy, right? No need to hit ctrl+f and have a thousand windows opening and clustering your view. This is specially true if you have many sends/receives with similar names, for example [$0-initialize] or anything you might use a lot. Using the "find tool" is not reading your code. Browsing your patch **is** reading your code.
 
 Say, if you're looking for a specific send/receive name related to some functionality of your code, like for example reading a sample from the disk, you will directly "follow the circles" from the top level down to your object starting by clicking on your subpatch that is responsible by reading a sample from the disk. Instead of searching the [s][r] objects in creating order ("ctrl+f") method you will only see the windows related to what you're looking for, because you know your code and you've marked it.
+
+
+***
+
+[**Next: 2 - Color Highlighting with easyflow ‐ inlets and outlets**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-inlets-and-outlets)
