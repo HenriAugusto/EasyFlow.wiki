@@ -74,3 +74,10 @@ After copy-pasting a vanilla's [cnv] object from a factory you do not need them 
 After copying the [cnv] objects into your patch you should delete the receive name" from them.
 
 For some reason the color values output form the color objects do not work with dynamic patching so creating the [cnv] objects dynamically doesn't work. Also clearing a [cnv]'s receive symbol from the patch results in a bug. This is the reason you must still delete the receive symbol from the [cnv]s you copy. The abastractions can't delete them automatically (for now).
+
+
+***
+
+[**Prev: 4 - Color Highlighting with easyflow ‐ variable wireless connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
+
+[**Next: 6 - Color Highlighting with easyflow ‐ considerations**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-considerations)
