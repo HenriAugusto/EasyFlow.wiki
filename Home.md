@@ -1,3 +1,5 @@
+# Easyflow
+
 The easyflow library of abstractions is meant to both simplify common task of dataflow in Pure Data but also to suggest, exemplify good programming practies and stimulate thought and discussion on writing better organized and maintainable code on pure data.
 
 The wiki will be dedicated to material regarding reflections and considerations about programming practices that are related to the library.
