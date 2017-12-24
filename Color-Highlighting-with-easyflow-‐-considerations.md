@@ -48,17 +48,12 @@ Here are some thoughts on the previously mentioned comparison
 1. if you want to change a color associated with a name you must edit all [cnv]s used with it.
    * not a big problem in small abstractions
    * you already need to do it if you decide for example to rename [send][receive][value] objects. In that case you'll probably want to use a powerful text editor (like Atom or Sublime text) to edit a lot of .pd files at once. Just run search+replace on all the files. This can be accomplished by opening the desired folder and hitting ctrl+shift+F on Atom or Sublime Text (windows shortcut)
+
 2. you can not customize the abstractions to change overall appearance at once ( edit [colorCnv] to your liking, for example)
    * not a problem if you don't intend in doing so
-
-### manual color highlighting
-
-1. if you want to change a color associated with a name you must edit all [cnv]s used with it.
-2. you can not customize the abstractions to change overall appearance at once ( edit [colorCnv] to your liking, for example)
-3. doesn't create any dependency as it only uses vanilla's [cnv] object
-4. you don't have to use any specific object to use it.
+   * same as number 1 for using searc+replace on the .pd files (but you would probably need RegEx)
 
 
 ***
 
-[Prev: 5 - **Color Highlighting with easyflow ‐ the abstractions**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-the-abstractions)
+[**Prev: 5 - Color Highlighting with easyflow ‐ the abstractions**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-the-abstractions)
