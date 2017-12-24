@@ -9,3 +9,10 @@ The second advantage is important because when you create an abstraction the inl
 ![easyflowMapImg.png](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/easyflowMapImg.png)
 
 I mark them with an [cnv] containing it's number with a black background and white label.
+
+
+***
+
+[**Prev: 1 - Color Highlighting with easyflow - introduction**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-introduction)
+
+[**Next: 3 - Color Highlighting with easyflow ‐ tagging**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
