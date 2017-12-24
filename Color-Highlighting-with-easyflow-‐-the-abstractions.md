@@ -1,53 +1,76 @@
 I'm assuming you've read all the previous chapters about the concepts of color highlighting.
 
-### note
+### Types of [cnv]
 
-They are "factory methods", meant to easily create the [cnv] objects from scratch. After loading the object you will probably want co copy/paste the [cnv] into your code and delete the abstraction because loading them takes some time due to the complex color abstractions. The [hsb][hsl] abstractions alone are somewhat big and there is one of each inside [colorSyntax], plus other stuff. So leaving them in your code can greatly increase the loading time of your patches.
+Currently the types of [cnv] objects that we aim to create are
 
-_(Maybe one day pd will do some sort of color highlighting automatically. I can dream, right?)_
+1. **rectangle**, non-labeled: used for marking matching [send][receive][value] objects
+2. **circle**: used for marking what [send][receive][value] objects are inside a subpatch
+3. **triangle**: used for marking variable wireless connections.
+1. **rectangle, labeled**: used for multiple purposes, including grouping [s][r][v] objects with related function.
 
-## The abstractions
+### manual vs automatic
 
-Now let's take a look at the abstractions created for the purpose of aiding you in making your code more readable.
+There are two ways of adding color hihglighting to your code with easyflow. I'll explain both and then compare then.
+
+## Automatic
+
+The automatic color highlighting methods lets you associate colors with unique names. Then you create an abstraction that loads one of the [cnv] "types" to highlight your code and pass the associated unique name as an argument and it loads the sets the [cnv] color automatically. 
+
+See, in the image below, that we have 4 unique [s][r] names *($0-testName1-4)*. They color are declared with the **[colorDef]** objects. When you change the definition of a color the corresponding objects change their color automatically. This provides an easy way to set up the colors.
+
+![autoColorHighlightingDemo.gif](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/autoColorHighlightingDemo.gif)
+
+For example, if you decide later to change the color associated with an name you don't have to manually set the new color on each [cnv] object.
+
+### [colorHighlighting]
+
+This is the object responsible for:
+
+1. holding the list of unique names and their associated colors
+2. calculating their integer value to be used with the |color( message to control vanilla's gui objects and sending it to the other objects
+
+### [colorDef]
+
+This is the object responsible for:
+
+1. telling [colorHighlighting] to add a (unique name,color) pair
+2. telling [colorHighlighting] that a color was updated
+
+### [colorCnv][colorCirc][colorTri][labelCnv]
+
+Those are the objects to create the display the [cnv] objects. They are meant to stay in your patch.
+
+## Manual
+
+Those are "factory objects", meant to create [cnv] objects of fixed colors. When creating one of them you specify exactly it's color (following *[colorSyntax]* definitions). After loading the object you copy-paste the [cnv] into your code and delete the abstraction. 
+
+Why? Because each of those factories contains a [colorSyntax] which is a big and complex object. If one would leave the factories in the patch then the loading time of the patches would increase significantly. If you have never seen what a .pd file looks like try loading one into a text editor. The .pd files must be parsed when loaded and when you have a lot of abstractions inside each other (some which are very complex themselves) Pure Data will have lots of file parsing to do.
+One more reason, as we will discuss later, is that it would add a dependency on your code.
+
+#### Important note
+
+After copy-pasting a vanilla's [cnv] object from a factory you do not need them anymore. You can just copy-paste from similar [cnv] that you have in your patch and edit it from there. (but the factory might still be usefull if you want to specify the color using *[colorSyntax]*)
+
+### [colorCnvF]
+
+![[easyflow/colorCnvF]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorCnvDemo.png)
+
+### [labelCnvF]
+
+![[easyflow/labelCnvF]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/labelCnvDemo.png)
+
+### [colorCircF]
+
+![[easyflow/colorCircF]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorCircDemo.png)
+
+### [colorTriF]
+
+![[easyflow/colorTriF]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorTriDemo.png)
 
 
-### [colorCnv]
+### note: You need to delete the receive symbol when using the "factory objects"
 
-![[easyflow/colorcnv]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorCnvDemo.png)
+After copying the [cnv] objects into your patch you should delete the receive name" from them.
 
-this object creates internally an rectangle [cnv] with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorCnv] any more. You can just copy paste from your code. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
-
-### [labelCnv]
-
-![[easyflow/labelCnv]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/labelCnvDemo.png)
-
-this object creates internally an [cnv] with the label provided as an argument. The background and label color can also be passed as arguments. After creating the abstraction you can copy-paste the [cnv] into your code. After it was copy pasted you might want to use [labelCnv] because it resizes automatically to fit the size of your label. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
-
-
-### [colorCirc]
-
-![[easyflow/colorCirc]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorCircDemo.png)
-
-this object creates internally an [cnv] with a white background and a Circular label with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorTnv] any more. You can just copy paste from your code. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
-
-
-### [colorTri]
-
-![[easyflow/colortri]](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/colorTriDemo.png)
-
-this object creates internally an [cnv] with a white background and a triangular label with the specified color to be copy-pasted into your code. After it was copy pasted you don't need to use [colorTnv] any more. You can just copy paste from your code. For now you must manually remove the _$0-cnv_ receive from the [cnv] until i figure a better approach.
-
-
-### [colorSyntax]
-
-this object is used internally to parse the arguments you provide to the objects above and output the right color. You can see it's help file for more information.
-
-### [guilla/colorPicker]
-
-Although this is **NOT** an object from the easyflow library (see [guilla](https://github.com/HenriAugusto/guilla)) it might be useful to set colors rapidly from inside PD.
-
-![[guilla/colorPicker]](https://github.com/HenriAugusto/guilla/blob/master/images/colorPickerDemo.gif)
-
-## Why you need to delete the receive symbol
-
-For some reason the color values output form the color objects do not work with dynamic patching so creating the [cnv] objects dynamically doesn't work. Also clearing a [cnv]'s receive symbol from the patch results in a bug. This is the reason you must still delete the receive symbol from the [cnv]s you copy. Can't delete them automatically (for now).
+For some reason the color values output form the color objects do not work with dynamic patching so creating the [cnv] objects dynamically doesn't work. Also clearing a [cnv]'s receive symbol from the patch results in a bug. This is the reason you must still delete the receive symbol from the [cnv]s you copy. The abastractions can't delete them automatically (for now).
