@@ -13,3 +13,9 @@ The same goes for [easyflow/sample~]. Note how the left and right play [send][re
 You can also use it to tag, for example, send/receives that are related to a specific function like initializing your code. There is "init" on the [s][r] names but the tag makes them easier to find (and you could remove "init" from the names if you wanted). This might be useful because we must enforce correct initiation. You can **not** easily know which [loadbang] object will be triggered first in a big patch so one should have only one and use wireless connections to ensure proper initialization order.
 
 ![initTags.png](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/initTags.png)
+
+***
+
+[**Prev: 2 - Color Highlighting with easyflow ‐ inlets and outlets**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-inlets-and-outlets)
+
+[**Next: 4 - Color Highlighting with easyflow ‐ variable wireless connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
