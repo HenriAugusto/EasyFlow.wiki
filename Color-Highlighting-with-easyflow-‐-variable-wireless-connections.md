@@ -67,3 +67,9 @@ And still if you look besides the subpatches [pd Update] and [pd rgbMaker] you w
 And finally note there is one triangle besides the [send] object for each send/receive name it will use.
 
 This way your variable wireless connection become evident in your code.
+
+***
+
+[**Prev: 3 - Color Highlighting with easyflow ‐ tagging**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
+
+[**Next: 5 - Color Highlighting with easyflow ‐ the abstractions**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-the-abstractions)
