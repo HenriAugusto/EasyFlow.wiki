@@ -6,6 +6,6 @@ On the screenshot of [arrayList] you can cleary see that the *"$0-listCold"* nam
 
 ***
 
-[**Prev: 3 - Color Highlighting with easyflow ‐ tagging**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
+[**Prev: Color Highlighting with easyflow ‐ tagging**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
 
-[**Next: 5 - Color Highlighting with easyflow ‐ variable wireless connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
+[**Next: Color Highlighting with easyflow ‐ variable wireless connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
