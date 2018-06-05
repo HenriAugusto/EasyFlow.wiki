@@ -6,7 +6,7 @@ I've devised those practices naturally to solve some organization challenges whe
 
 The result was some kind of color highlighting, somewhat similar to syntax highlighting but you're not coloring words according to their use but instead coloring wireless connections in order to take advantage of the [send][receive] objects to write clean and easily readable code.
 
-**It is important to note that those techniques should **not** alter in anyway the functionality of the code.** Just like syntax highlighting in any text editor.
+**It is important to note that those techniques should **not** alter in anyway the functionality of the code.** Just like syntax highlighting in any text editor. (*There is a single justifiable exception.*)
 
 PD is a graphical language. So managing space is crucial to organizing your code (especially if you're using small displays).
 
