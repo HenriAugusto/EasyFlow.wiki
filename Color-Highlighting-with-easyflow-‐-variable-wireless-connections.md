@@ -70,6 +70,6 @@ This way your variable wireless connection become evident in your code.
 
 ***
 
-[**Prev: Color Highlighting with easyflow ‐ tagging**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
+[**Prev: Color Highlighting with easyflow ‐ local connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-local-connections)
 
 [**Next: Color Highlighting with easyflow ‐ the abstractions**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-the-abstractions)
