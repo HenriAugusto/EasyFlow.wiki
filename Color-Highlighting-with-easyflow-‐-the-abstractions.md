@@ -7,7 +7,8 @@ Currently the types of [cnv] objects that we aim to create are
 1. **rectangle**, non-labeled: used for marking matching [send][receive][value] objects
 2. **circle**: used for marking what [send][receive][value] objects are inside a subpatch
 3. **triangle**: used for marking variable wireless connections.
-1. **rectangle, labeled**: used for multiple purposes, including grouping [s][r][v] objects with related function.
+4. **rectangle, labeled**: used for multiple purposes, including grouping [s][r][v] objects with related function.
+5. **curly**: used for marking local [s][r] names (ie. telling they are/should be used only on that patch)
 
 ### manual vs automatic
 
@@ -37,9 +38,17 @@ This is the object responsible for:
 1. telling [colorHighlighting] to add a (unique name,color) pair
 2. telling [colorHighlighting] that a color was updated
 
-### [colorCnv][colorCirc][colorTri][labelCnv]
+### [colorCnv][colorCirc][colorTri][labelCnv][colorCurly]
 
 Those are the objects to create the display the [cnv] objects. They are meant to stay in your patch.
+
+### [sColor][rColor]
+
+It is a wrapper containing a [colorCnv] and a [send][receive] object!
+
+**Those are the only exception in the sense that they DO alter code functionality**. That means: if someone doesn't have easyflow and tries to load the patch the [s][r] inside [sColor][rColor] will not be created, thus the code will behave unexpectedly. Yet they are **powerful** because they're the only ones that are updated automatically when you change the [s][n] making changes on the code very easy. Also when you move the object the colored canvas is moved automatically with it!
+
+![sColor demo](https://github.com/HenriAugusto/easyflow/blob/master/wikiFiles/sColor%20rColor%20demo.gif)
 
 ## Manual
 
