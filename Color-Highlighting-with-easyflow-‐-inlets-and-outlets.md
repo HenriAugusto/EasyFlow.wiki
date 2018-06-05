@@ -13,6 +13,6 @@ I mark them with an [cnv] containing it's number with a black background and whi
 
 ***
 
-[**Prev: 1 - Color Highlighting with easyflow - introduction**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-introduction)
+[**Prev: Color Highlighting with easyflow - introduction**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-introduction)
 
-[**Next: 3 - Color Highlighting with easyflow ‐ tagging**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
+[**Next: Color Highlighting with easyflow ‐ tagging**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
