@@ -18,4 +18,4 @@ You can also use it to tag, for example, send/receives that are related to a spe
 
 [**Prev: 2 - Color Highlighting with easyflow ‐ inlets and outlets**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-inlets-and-outlets)
 
-[**Next: 4 - Color Highlighting with easyflow ‐ variable wireless connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
+[**Next: 4 - Color Highlighting with easyflow ‐ local connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-local-connections)
