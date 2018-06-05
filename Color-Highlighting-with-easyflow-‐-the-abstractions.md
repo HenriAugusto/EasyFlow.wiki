@@ -87,6 +87,6 @@ For some reason the color values output form the color objects do not work with 
 
 ***
 
-[**Prev: 4 - Color Highlighting with easyflow ‐ variable wireless connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
+[**Prev: Color Highlighting with easyflow ‐ variable wireless connections**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
 
-[**Next: 6 - Color Highlighting with easyflow ‐ considerations**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-considerations)
+[**Next: Color Highlighting with easyflow ‐ considerations**](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-considerations)
