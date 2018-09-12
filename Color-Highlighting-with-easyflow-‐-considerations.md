@@ -38,7 +38,7 @@ Here are some thoughts on the previously mentioned comparison
 3. *"creates a dependency of easyflow on the patch its being used "*
    * easyflow is very small and you can include it on whatever you're distributing.
    * maybe your patch already has a dependency on easyflow because you're using it's other abstractions.
-   * it will probably be on Deken (:heart:) soon
+   * it's available on Deken (:heart:)
 4. *"you must have one [colorHighlighting] abstraction anywhere."*
    * You won't want to have one of this on each abstraction if you're designing a library but it's perfectly fine to add one to an big patch.
    * you don't need to use automatic on every abstraction, just the complex ones.
