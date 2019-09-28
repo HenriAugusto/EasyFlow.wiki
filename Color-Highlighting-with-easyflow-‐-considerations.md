@@ -7,7 +7,8 @@ When to use automatic and when to use manual color highlighting?
 1. gives you more control and is easier and faster to manage
 2. you can customize the abstractions to change overall appearance at once ( edit [colorCnv] to your liking, for example)
 3. creates a dependency of easyflow on the patch its being used
-4. you must have one [colorHighlighting] abstraction anywhere.
+4. you must have one [colorHighlighting] abstraction anywhere 
+5. Adds overhead
 
 ### manual color highlighting
 
@@ -28,6 +29,8 @@ Here are my suggestions
    * does it already have dependencies?
       * yes: use automatic and distribute easyflow along with the patch
       * no: use automatic if you don't care adding one or manual if you don't want to
+
+Also, since automatic uses more code consider the overhead when designing performance-critical patches.
 
 ### More on deciding
 
