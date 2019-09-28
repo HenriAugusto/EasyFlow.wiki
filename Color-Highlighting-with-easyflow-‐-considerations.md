@@ -30,7 +30,7 @@ Here are my suggestions
       * yes: use automatic and distribute easyflow along with the patch
       * no: use automatic if you don't care adding one or manual if you don't want to
 
-Also, since automatic uses more code consider the overhead when designing performance-critical patches.
+**Also, since automatic uses more code consider the overhead when designing performance-critical patches.** more objects in the chain = more time
 
 ### More on deciding
 
