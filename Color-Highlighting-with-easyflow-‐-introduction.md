@@ -6,7 +6,7 @@ I've devised those practices naturally to solve some organization challenges whe
 
 The result was some kind of color highlighting, somewhat similar to syntax highlighting but you're not coloring words according to their use but instead coloring wireless connections in order to take advantage of the [send][receive] objects to write clean and easily readable code.
 
-**It is important to note that those techniques should **not** alter in anyway the functionality of the code.** Just like syntax highlighting in any text editor. (*There is a single justifiable exception.*)
+**It is important to note that those techniques should **not** alter the functionality of the code in any way. ** Just like syntax highlighting in any text editor. (*There is a single, justifiable, exception.*)
 
 PD is a graphical language. So managing space is crucial to organizing your code (especially if you're using small displays).
 
@@ -14,6 +14,11 @@ You should see many examples of color highlighting throughout the easyflow libra
 
 *(if you don't know what an abstraction does just check easyflow-help.pd. Every examples use only vanilla and easyflow unless otherwise noted)*
 
+***
+In this wiki we will
+* Explain the concept of color highlighting
+* Show you the some [easyflow] objects that you may use to aid you in the task. There are two workflows presented.
+* Discuss the workflows and when to use each one
 ***
 ## Motivation
 
@@ -30,7 +35,7 @@ Now let's get rid of this mess using wireless connections
 
 ![[easyflow/ListConcatenate] abstraction without colors but with wireless connections](https://github.com/HenriAugusto/EasyFlow/blob/master/wikiFiles/ListConcatenateWithWireless.png)
 
-Image you don't know (maybe you really don't) what this code does. How fast can you figure it out? How easy it is to follow the data flow? How many wireless connections are there? Now let's do something to make it easier for our eyes to find matching [send][receive] objects. For each unique [s][r] name we will add a colored [cnv] object besides it, with a matching unique color. (unique name = unique color)
+Imagine you don't know (maybe you really don't) what this code does. How fast can you figure it out? How easy it is to follow the data flow? How many wireless connections are there? Now let's do something to make it easier for our eyes to find matching [send][receive] objects. For each unique [s][r] name we will add a colored [cnv] object besides it, with a matching unique color. (unique name = unique color)
 
 ![[easyflow/ListConcatenate] abstraction with colors!](https://github.com/HenriAugusto/EasyFlow/blob/master/wikiFiles/ListConcatenateColorHighlight.png)
 
