@@ -12,8 +12,10 @@ The wiki will be dedicated to material regarding reflections and considerations 
 
 [3 - Color Highlighting with easyflow ‐ tagging](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-tagging)
 
-[4 - Color Highlighting with easyflow ‐ variable wireless connections](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
+[4 - Color Highlighting with easyflow ‐ local connections](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-local-connections)
 
-[5 - Color Highlighting with easyflow ‐ the abstractions](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-the-abstractions)
+[5 - Color Highlighting with easyflow ‐ variable wireless connections](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-variable-wireless-connections)
 
-[6 - Color Highlighting with easyflow ‐ considerations](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-considerations)
+[6 - Color Highlighting with easyflow ‐ the abstractions](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-the-abstractions)
+
+[7 - Color Highlighting with easyflow ‐ considerations](https://github.com/HenriAugusto/easyflow/wiki/Color-Highlighting-with-easyflow-%E2%80%90-considerations)
